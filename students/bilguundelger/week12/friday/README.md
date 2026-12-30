@@ -107,4 +107,3 @@ pg_indexes ашиглан индекс үүссэнийг шалгасан.
 - search.html → catalog.html
 - search.html → book-5.html
 
-Гурван HTML хуудсыг validator.w3.org дээр шалгаж, 0 error болгосон.
